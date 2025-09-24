@@ -69,8 +69,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -123,3 +121,4 @@ source/app/web/statics/preview
 .test
 source/run/serve/static/app.js
 metrics.config.yml
+config.bat
